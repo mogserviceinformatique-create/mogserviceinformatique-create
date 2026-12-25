@@ -21,7 +21,7 @@ Je préfère les échanges concrets : parler d'un besoin, comprendre le problèm
 
 **Mes comptes GitHub :**
 
-- [@mogserviceinformatique-create](https://github.com/mogserviceinformatique-create) — ce compte, utilisé depuis 2024.
+- [@mogserviceinformatique-create](https://github.com/mogserviceinformatique-create) — un de mes comptes personnels.
 - [@Med2568](https://github.com/Med2568) — mon compte personnel historique, créé en 2022.
 - [@mohamedoumarougarba-til227](https://github.com/mohamedoumarougarba-til227) — mon compte principal pour le développement et mes projets actuels.
 
@@ -35,6 +35,6 @@ I am Mohamed Oumarou Garba (MOG), an independent IT technician based in Niamey, 
 
 I work on practical IT support and build software solutions to address real needs. My interests include accessible digital tools, automation, and useful software.
 
-This is one of my personal GitHub accounts, used since 2024. I also own [@Med2568](https://github.com/Med2568), created in 2022, and my main development account, [@mohamedoumarougarba-til227](https://github.com/mohamedoumarougarba-til227). My current projects are primarily maintained on my main account.
+This is one of my personal GitHub accounts. I also own [@Med2568](https://github.com/Med2568), created in 2022, and my main development account, [@mohamedoumarougarba-til227](https://github.com/mohamedoumarougarba-til227). My current projects are primarily maintained on my main account.
 
 **Official websites:** [TIL Niger](https://tilniger.com/) · [MOG portfolio](https://mohamed.tilniger.com/)
